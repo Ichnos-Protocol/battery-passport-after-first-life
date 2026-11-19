@@ -17,27 +17,27 @@ The repository is not a repository of the Eclipse Tractus-X project, and no Cate
 
 ## Status
 
-The repository is in its setup. The table states what each folder holds on 2026-11-16.
+The table states what each folder holds on 2026-11-19.
 
 | Folder | Content | State |
 |---|---|---|
 | `docs/proposal/` | The text of the proposal CX-0160-4 | Draft 0.8 of 2026-11-19 |
 | `docs/api/` | The OpenAPI specification `openAPI.yaml` of the lifecycle notification API (OpenAPI 3.1.0, four POST operations), the eight JSON schemas of `docs/api/schemas/`, and the generated JSON schema and the example payload of each proposed aspect model in `docs/api/aspects/` | Written in phases P1 and P2 of the implementation specification |
 | `docs/` | The methodology, the citation catalogue with 287 quotes, the list of the items that no standard covers, and the lessons from a first implementation | Written, listed in `docs/README.md` |
-| `docs/architecture/` | The implementation specification of the standalone reference server, `implementation_plan.md` | Version 14 of 2026-11-19; the owner approved version 7 on 2026-11-16; version 8 corrects defects of the text that the execution of phases P1 to P3 found, which wait for the owner's confirmation; version 9 adds the tests of the configuration reader, the logger and the identifier conversions by the owner's order of 2026-11-17; version 10 closes the review of the code of phases P4 and P5 and records the owner's three decisions of 2026-11-19; version 11 records the differences that the execution of phases P4 to P6 found; version 12 records the verification of Tractus-X EDC 0.13.0 in phase P7, the owner's three decisions on the connector binding of 2026-11-19 and four corrections that published texts decide; version 13 records the first run across Tractus-X EDC 0.13.0 connectors, the owner's three decisions after that run and the connector binding of the test kit; version 14 records the second run across the connectors and the owner's three decisions after that run; phases P1 (the contract), P2 (the models) and P3 (the database) are delivered; phases P4 to P8 wait for the approval of the owner |
-| `docs/` | Architecture, administration guide, adoption view, development view, operations view | Not yet written |
+| `docs/architecture/` | The implementation specification of the standalone reference server, `implementation_plan.md` | Version 15 of 2026-11-19; the owner approved version 7 on 2026-11-16, and versions 8 to 15 record the corrections, the differences and the owner's decisions that the execution of the phases found, each listed in the header of the specification; phases P1 (the contract) to P7 (the connector binding) are executed, and phase P8 writes the documentation, the remaining workflows and the registry states |
+| `docs/architecture/README.md`, `docs/admin/README.md`, `docs/adoption-view.md`, `docs/development-view.md`, `docs/operations-view.md` | The architecture documentation in the twelve arc42 sections, the administrator guide, and the adoption view, the development view and the operations view of a Tractus-X KIT | Written in phase P8 of the implementation specification |
 | `models/` | The three proposed aspect models BatteryPassportLifecycle, BatteryPassportSuccessors and BatteryPassportAccessMap (Semantic Aspect Meta Model, SAMM), each in version 1.0.0 with the status draft | Written in phase P2 of the implementation specification; each model passes the validation of the SAMM command line tool 2.11.1 |
-| `server/` | The reference server (Node.js 24, Express, PostgreSQL) | Phases P1 to P3 are written: the package file, the lock file, the compiler of the aspect schemas, the database access of `server/src/db/` with the three migration files (17 tables, 16 functions, 37 triggers, 12 row-level security policies) and four test files. The services, the routes and the application are not yet written |
-| `tck/` | The conformance test kit, one test per conformance criterion | Not yet written |
+| `server/` | The reference server (Node.js 24, Express, PostgreSQL) | Written in phases P1 to P7: the composition root, the routes of the lifecycle notification API and of the operator endpoints, the services, the connector modules of Tractus-X EDC 0.13.0, the database access with the four migration files (18 tables, 12 row-level security policies) and 33 test files; `server/README.md` lists the folders |
+| `tck/` | The conformance test kit, one test per conformance criterion | Written in phases P6 and P7: the sixteen test files `CAC-001.tck.mjs` to `CAC-016.tck.mjs`, the in-process binding, the connector binding and the local deployment `docker-compose.yml`; `tck/README.md` records the runs across the connectors |
 | `requirements/` | The requirements registry, from stakeholder requirements to verification measures | 539 records, listed in `requirements/README.md` |
 | `sources/` | The source texts that their licenses allow to redistribute | 97 files, listed in `sources/SOURCES.json` |
 | `scripts/` | The checks of the repository | The license header check, the source register check, the requirement check, the private reference check, the annex check, the specification check, the model validation script `validate-models.sh` and the licence check of the locked packages `check-dependency-licenses.mjs` |
 
-The folder `.github/` holds the continuous integration: the workflows of the repository checks, of the OpenAPI lint, of the model validation and of the tests of the server, and the CodeQL workflow, the TruffleHog workflow and the Dependabot file. The implementation specification assigns the last three files to phase P8, and the three files are delivered ahead of phase P8 by the plan of the owner of 2026-11-16.
+The folder `.github/` holds the continuous integration: the workflows of the repository checks, of the OpenAPI lint, of the model validation and of the tests of the server, and the CodeQL workflow, the TruffleHog workflow and the Dependabot file. The implementation specification assigns the last three files to phase P8, and the three files were delivered ahead of phase P8 by the plan of the owner of 2026-11-16.
 
 ## Installation and usage
 
-`INSTALL.md` describes the installation, the lint of the OpenAPI file, the validation of the models, the test database and the tests of the server. The checks of the repository need Node.js 24.
+`INSTALL.md` describes the installation, the lint of the OpenAPI file, the validation of the models, the test database, the tests of the server, the database of a deployment and the conformance test kit. `docs/admin/README.md` is the administrator guide of a deployment. The checks of the repository need Node.js 24.
 
 Run the checks at the repository root:
 

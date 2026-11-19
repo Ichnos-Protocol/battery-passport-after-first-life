@@ -20,9 +20,11 @@
     "Q-200"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/submodels/accessMapService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/accessMap.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-015",
@@ -134,9 +136,11 @@
     "Q-034"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-018",
@@ -202,9 +206,11 @@
     "Q-034"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-018",
@@ -264,9 +270,11 @@
     "Q-034"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleCatalogue.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleCatalogue.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-018",
@@ -332,9 +340,11 @@
     "Q-034"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-021",
@@ -400,9 +410,11 @@
     "Q-034"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleCatalogue.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleCatalogue.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-018",
@@ -467,9 +479,11 @@
     "Q-034"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-021"
@@ -527,9 +541,11 @@
     "Q-034"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-021"
@@ -586,9 +602,11 @@
     "Q-202"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-021"
@@ -649,9 +667,11 @@
     "Q-202"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-020",
@@ -709,9 +729,11 @@
     "Q-034"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-020",
@@ -782,9 +804,11 @@
     "Q-202"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-021",
@@ -850,9 +874,11 @@
     "Q-969"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-014",
@@ -918,9 +944,11 @@
     "Q-970"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-020",
@@ -999,9 +1027,11 @@
     "Q-034"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-020",
@@ -1061,9 +1091,11 @@
     "Q-970"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-020"
@@ -1120,9 +1152,11 @@
     "Q-971"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "partial",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in part. The note of section 5.2 of docs/architecture/implementation_plan.md, version 15 states: the authorisation with its period governs the writes after the waste status only (D18 (The successor's authorisation with its period), §5.7)."
    },
    "verification": [
     "VM-SWE-DATASET-016"
@@ -1314,9 +1348,11 @@
     "Q-971"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "partial",
+    "where": [
+     "server/src/dataset/lifecycleRecordReader.mjs"
+    ],
+    "note": "The reference server implements the requirement in part. The note of section 5.2 of docs/architecture/implementation_plan.md, version 15 states: delivers the links with their operation, the supersession and the repair certificates; delivers no treatment description, no descriptive term and no original placing date (D46 (The partial delivery of the lifecycle data))."
    },
    "verification": [
     "VM-SWE-DATASET-032"
@@ -1425,9 +1461,11 @@
     "Q-970"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/submodels/accessMapService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/accessMap.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-SUBMODELS-004",
@@ -1528,9 +1566,11 @@
     "Q-971"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/routes/submodelRoutes.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/submodelRoutes.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-SUBMODELS-016",
@@ -1583,9 +1623,11 @@
     "Q-034"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/twins/shellDescriptor.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/shellDescriptor.test.mjs."
    },
    "verification": [
     "VM-SWE-TWINS-035"
@@ -1639,9 +1681,11 @@
     "Q-028"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleRecordReader.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is tck/CAC-004.tck.mjs."
    },
    "verification": [
     "VM-SWE-TWINS-035"
@@ -1688,9 +1732,11 @@
    "releasePlan": "this-release",
    "dependsOn": [],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/routes/lifecycleNotificationRoutes.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleNotificationRoutes.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-BACKEND-040"
@@ -1743,9 +1789,11 @@
    "releasePlan": "this-release",
    "dependsOn": [],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/routes/lifecycleNotificationRoutes.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleNotificationRoutes.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-BACKEND-040"
@@ -1800,9 +1848,11 @@
     "Q-971"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/audit/auditLog.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/audit.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-AUDIT-011"
@@ -1852,9 +1902,11 @@
     "Q-971"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "partial",
+    "where": [
+     "server/src/db/migrations/003_policies.sql"
+    ],
+    "note": "The reference server implements the requirement in part. The note of section 5.2 of docs/architecture/implementation_plan.md, version 15 states: a write on a passport that the deployment does not hold answers 404 (D6 (One deployment, one company, one writer), §5.7)."
    },
    "verification": [
     "VM-SWE-ACCESS-022"
@@ -2023,9 +2075,11 @@
    "releasePlan": "this-release",
    "dependsOn": [],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/messageHeader.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/messageHeader.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-011"
@@ -2088,9 +2142,11 @@
     "Q-025"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/offerPublisher.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/offerPublisher.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-015"
@@ -2148,9 +2204,11 @@
     "Q-025"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/notificationPlan.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/notificationPlan.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-015",
@@ -2303,9 +2361,11 @@
    "releasePlan": "this-release",
    "dependsOn": [],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/background/outboxWorker.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/outboxWorker.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-BGWORK-005"
@@ -2377,9 +2437,11 @@
     "Q-025"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/background/outboxWorker.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/outboxWorker.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-BGWORK-006"
@@ -2448,9 +2510,11 @@
     "Q-971"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "partial",
+    "where": [
+     "server/src/db/migrations/003_policies.sql"
+    ],
+    "note": "The reference server implements the requirement in part. The note of section 5.2 of docs/architecture/implementation_plan.md, version 15 states: the policy admits the data provider only; no authorised company writes (D6 (One deployment, one company, one writer), §5.7)."
    },
    "verification": [
     "VM-SWE-RDB-005"
@@ -2699,9 +2763,11 @@
     "Q-034"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/db/migrations/002_triggers.sql"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/databaseRules.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-RDB-035"
@@ -2757,9 +2823,11 @@
     "Q-034"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/db/migrations/002_triggers.sql"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/databaseRules.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-RDB-035"
@@ -2816,9 +2884,11 @@
     "Q-970"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/db/migrations/001_schema.sql"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/databaseRules.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-RDB-035"
@@ -2944,9 +3014,11 @@
     "Q-1010"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/issuerContractService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/issuerContracts.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-022"
@@ -3002,9 +3074,11 @@
     "Q-1002"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/batteryInformationPuller.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/issuerContracts.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-023"
@@ -3060,9 +3134,11 @@
     "Q-1002"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/batteryInformationPuller.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/issuerContracts.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-024"
@@ -3988,9 +4064,11 @@
     "Q-1008"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "partial",
+    "where": [
+     "server/src/db/migrations/003_policies.sql"
+    ],
+    "note": "The reference server implements the requirement in part. The note of section 5.2 of docs/architecture/implementation_plan.md, version 15 states: the policy admits the data provider only; no authorised company writes (D6 (One deployment, one company, one writer), §5.7)."
    },
    "verification": [
     "VM-SWE-DATASET-054"
@@ -4047,9 +4125,11 @@
     "Q-022"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-055"
@@ -4120,9 +4200,11 @@
     "Q-998"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-056"
@@ -4184,9 +4266,11 @@
     "Q-969"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/submodels/submodelService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/submodelRoutes.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-057"
@@ -4243,9 +4327,11 @@
     "Q-022"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-058"
@@ -4301,9 +4387,11 @@
     "Q-021"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/access/accessRecordService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/accessRecords.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-059"
@@ -4379,9 +4467,11 @@
     "Q-1007"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/access/accessRecordService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/accessRecords.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-060"
@@ -4438,9 +4528,11 @@
     "Q-021"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/access/accessRecordService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/accessRecords.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-ACCESS-037"
@@ -4760,9 +4852,11 @@
     "Q-1008"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/twins/shellDescriptor.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/shellDescriptor.test.mjs."
    },
    "verification": [
     "VM-SWE-TWINS-045"
@@ -4941,9 +5035,11 @@
     "Q-1011"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/notificationPlan.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/notificationPlan.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-032"
@@ -4999,9 +5095,11 @@
     "Q-1008"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-061"
@@ -5058,9 +5156,11 @@
     "Q-1002"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/submodels/submodelService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/submodelRoutes.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-062"
@@ -5123,9 +5223,11 @@
     "Q-1011"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/issuerContractService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/issuerContracts.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-033"
@@ -5240,9 +5342,11 @@
     "Q-1002"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/access/accessRecordService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/accessRecords.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-ACCESS-039"
@@ -5306,9 +5410,11 @@
     "Q-021"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/access/accessRecordService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/accessRecords.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-063"
@@ -5360,9 +5466,11 @@
     "Q-971"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/notificationPlan.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/notificationPlan.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-034"
@@ -5413,9 +5521,11 @@
     "Q-1008"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/notificationPlan.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/notificationPlan.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-035"
@@ -5463,9 +5573,11 @@
    "releasePlan": "this-release",
    "dependsOn": [],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/notificationPlan.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/notificationPlan.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-036"
@@ -5510,9 +5622,11 @@
     "Q-1007"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/notificationPlan.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/notificationPlan.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-037"
@@ -5555,9 +5669,11 @@
     "Q-1002"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/offerPublisher.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/offerPublisher.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-038"
@@ -5598,9 +5714,11 @@
    "releasePlan": "this-release",
    "dependsOn": [],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/notificationSender.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/notificationSender.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-039"
@@ -5641,9 +5759,11 @@
    "releasePlan": "this-release",
    "dependsOn": [],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/connector/notificationPlan.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/notificationPlan.test.mjs."
    },
    "verification": [
     "VM-SWE-CXCLIENT-040"
@@ -5684,9 +5804,11 @@
    "releasePlan": "this-release",
    "dependsOn": [],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "partial",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in part. The note of section 5.2 of docs/architecture/implementation_plan.md, version 15 states: a write on a passport that the deployment does not hold answers 404 (D6 (One deployment, one company, one writer), §5.7)."
    },
    "verification": [
     "VM-SWE-DATASET-064"
@@ -5729,9 +5851,11 @@
     "Q-1006"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-065"
@@ -5772,9 +5896,11 @@
    "releasePlan": "this-release",
    "dependsOn": [],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-066"
@@ -5818,9 +5944,11 @@
     "Q-1007"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-067"
@@ -5864,9 +5992,11 @@
     "Q-961"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-068"
@@ -5910,9 +6040,11 @@
     "Q-1008"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-069"
@@ -5956,9 +6088,11 @@
     "Q-026"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-070"
@@ -6000,9 +6134,11 @@
    "releasePlan": "this-release",
    "dependsOn": [],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/dataset/lifecycleService.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleService.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-071"
@@ -6045,9 +6181,11 @@
     "Q-409"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/routes/lifecycleNotificationRoutes.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleNotificationRoutes.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-BACKEND-052"
@@ -6094,9 +6232,11 @@
    "releasePlan": "this-release",
    "dependsOn": [],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/routes/lifecycleNotificationRoutes.mjs"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/lifecycleNotificationRoutes.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-BACKEND-053"
@@ -6139,9 +6279,11 @@
     "Q-1013"
    ],
    "implementation": {
-    "state": "missing",
-    "where": [],
-    "note": "The reference server of this repository is not built yet."
+    "state": "implemented",
+    "where": [
+     "server/src/db/migrations/002_triggers.sql"
+    ],
+    "note": "The reference server implements the requirement in the file that section 5.2 of docs/architecture/implementation_plan.md, version 15 names; the test of the requirement is server/test/databaseRules.integration.test.mjs."
    },
    "verification": [
     "VM-SWE-DATASET-072"

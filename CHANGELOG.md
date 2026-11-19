@@ -34,8 +34,13 @@ All notable changes to this repository are documented in this file. The format f
 - The workflow `.github/workflows/tests.yml`, which runs the tests of the server with a PostgreSQL 17 database and the licence check on every pull request and on every push to the branch `main`.
 - The CodeQL workflow `.github/workflows/codeql.yml`, the TruffleHog workflow `.github/workflows/trufflehog.yml` and the Dependabot file `.github/dependabot.yml`. The implementation specification assigns the three files to phase P8, and the three files are delivered ahead of phase P8 by the plan of the owner of 2026-11-16 for the continuous integration.
 
+- Phase P8 (the documentation, the remaining workflows and the registry states) of the implementation specification: the architecture documentation `docs/architecture/README.md` in the twelve arc42 sections, the administrator guide `docs/admin/README.md`, and the adoption view `docs/adoption-view.md`, the development view `docs/development-view.md` and the operations view `docs/operations-view.md` of a Tractus-X KIT.
+- The chain of each operation of the lifecycle notification API, from the regulation to its test files, in section 6 of `docs/methodology.md`, and the four proposed notification contexts and the error body of a refused notification in `docs/proposals.md`.
+
 ### Changed
 
+- The field `implementation` of the 71 software requirements that the reference server implements holds the state and the files of section 5.2 of the implementation specification, version 15: 65 requirements have the state `implemented`, and 6 requirements have the state `partial` with the note of section 5.2.
+- `INSTALL.md` states the database of its own of a deployment, the order of the commands `npm run create-role` and `npm run migrate`, the start of the server and the commands of the conformance test kit. `README.md`, `docs/README.md` and `server/README.md` state the content of each folder after phases P1 to P8.
 - The process requirements PrR-CXD-026 (Three proposed models in the sldt-semantic-models layout) and PrR-CXD-028 (One conformance test per criterion CX-0160-4-CAC-001 to 016) and their verification measures name the three proposed aspect models and the sixteen conformance criteria.
 - The citation catalogue holds 287 quotes. The numbers 265 and 266 are not used.
 - Changed: the specification checker is a Node.js script, `scripts/spec-gate-check.mjs`. The Node.js script replaces `scripts/spec_gate_check.py` and takes the same options.

@@ -44,6 +44,23 @@ The waste receiver sends the notification BatteryBecameWaste to the data provide
 
 The recycler sends the notification PassportEnded after the recycling of the battery to the data provider of the passport, to the manufacturer that the digital nameplate names and to the successor from whom the recycler received the battery. The recycler may also send the notification to the data provider of each predecessor passport. The notification names the passport, the recycling date, the BPNL of the recycler and, as an option, the digital twin of the CX-0131 material recycling certificate. The data provider then records the end of the passport in the lifecycle submodel. The proposal defines the notification in section 4.3 and the rule of the end of the passport in section 2.1.7.
 
+### 2.5 The four proposed notification contexts
+
+The MessageHeader of CX-0151 names the context of a notification, and the Catena-X standards hold no context of the four lifecycle notifications. The proposal proposes one context per operation in Table 4.3, and the schema file `api/schemas/MessageHeader.schema.json` of this repository admits exactly these four values:
+
+| Operation | Proposed context |
+|---|---|
+| NewPassportIssued | `BatteryPass-BatteryPassLifecycleNotificationAPI-NewPassportIssued:1` |
+| BatteryRepaired | `BatteryPass-BatteryPassLifecycleNotificationAPI-BatteryRepaired:1` |
+| BatteryBecameWaste | `BatteryPass-BatteryPassLifecycleNotificationAPI-BatteryBecameWaste:1` |
+| PassportEnded | `BatteryPass-BatteryPassLifecycleNotificationAPI-PassportEnded:1` |
+
+The proposal defines the contexts in Table 4.3 of section 4.3 and requires them in section 4.3 item 4.
+
+### 2.6 The error body of a refused notification
+
+The Industry Core KIT leaves the error body of a notification endpoint optional. The proposal requires a body whose text states what failed, the reason of the failure and what the sender must do. The schema file `api/schemas/ErrorResponse.schema.json` of this repository defines the body with the error envelope and the result object of decision Q-409 (whether served aspect payloads skip the response envelope). The proposal defines the rule in section 4.3 item 7 and decision D18 of Annex C.
+
 ## 3. The notification asset and its policy
 
 Each receiver of a lifecycle notification registers exactly one connector asset for the lifecycle notification API. The asset carries the proposed taxonomy name `cx-taxo:BatteryPassLifecycleNotificationAPI` and the version `1.0`. The asset is offered under the usage purpose `cx.circular.dpp:1` of CX-0160 and, once CX-0152 (Policy Constraints for Data Exchange) registers the purpose, under the proposed usage purpose `cx.circular.dpp.lifecycle:1`. A sender negotiates a contract for the asset before the sender sends a notification. A sender that finds no asset, or whose contract the receiver refuses, records the receiver and the date of the attempt and does not send. The Catena-X taxonomy does not hold the name, and CX-0152 does not hold the purpose. The proposal defines the asset in section 4.3 items 1 to 3 and the usage purposes in Table 2.2.
@@ -101,6 +118,7 @@ Annex B of the proposal names 20 points where the proposal differs from a legal 
 **Point 13.** A battery placed on the market in several Member States has a producer per Member State, so the waste receiver names the successor of the Member State where the battery became waste. Pointer: Annex B.4 point 13.
 
 **Point 17.** The data provider records the end of the passport without an authorisation of the successor, because the end follows from the recycling. Pointer: Annex B.4 point 17 and section 2.1.7 item 3.
+
 ### 4.5 The lifecycle notification API across the connector (Annex B.5)
 
 **Point 20.** The provider data plane of Tractus-X EDC 0.13.0 answers every refusal of the receiving backend with 500 and without the descriptive error body that section 4.3 item 7 requires, so the sender learns neither the refusal code nor the reason; the point asks the Digital Product Passport Expert Group how the error body reaches the sender. Pointer: Annex B.5 point 20 and section 4.3 item 7.
