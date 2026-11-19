@@ -420,6 +420,23 @@ version 15. The questions and the selected option labels are quoted as he answer
    last delivered phase and the annex files reach phase P5. Which phase should the check require?" Selected option:
    "--require P5". The option stated: the check covers every annex file; all 29 are equal today, so it passes now.
 
+## Two decisions after specification version 16 (2026-11-19)
+
+Francesco chose one option for each of two questions of 2026-11-19, after version 16 found that the start of the server
+publishes only the notification asset again. The first question replaces the premise of decision 3 of the section "Four
+decisions after phase P8 (2026-11-19)", which stated that a restart publishes every offer again. The questions and the
+selected option labels are quoted as he answered them:
+
+1. Question: "Decision 1 (asked again, my earlier premise was wrong): the start of the server republishes only the
+   notification asset, so after a new data plane key the passport, access map and provider contract offers keep the old
+   key and partner reads answer 401. How should a key replacement work?" Selected option: "Start republishes all". The
+   option stated: code change: the start publishes every offer again, so a restart with the new key is the whole
+   procedure.
+2. Question: "Decision 2: method section 10 says the last history entry of every carried record is the carry-over entry
+   of 2026-11-16, which 119 records no longer meet. Should the sentence say the first history entry instead?" Selected
+   option: "Reword to first entry". The option stated: section 10 states that the first history entry of each carried
+   record is the carry-over entry.
+
 ## NOTICE
 
 This work is licensed under the [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode).
