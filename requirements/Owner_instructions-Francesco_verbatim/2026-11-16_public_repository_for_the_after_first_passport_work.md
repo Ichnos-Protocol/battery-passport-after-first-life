@@ -401,6 +401,25 @@ option labels are quoted as he answered them:
    422; id in-process". The option stated: same rule as CAC-012 in version 14: outcome and status in both bindings, the
    refusal id only in-process.
 
+## Four decisions after phase P8 (2026-11-19)
+
+Francesco chose one option for each of four questions of 2026-11-19, after phase P8 was executed from specification
+version 15. The questions and the selected option labels are quoted as he answered them:
+
+1. Question: "Decision 1: Dependabot fails every week on the docker entry for the folder tck/, which holds no Dockerfile
+   and only image names as variables. What should happen to the entry?" Selected option: "Remove the entry". The option
+   stated: no more failed runs; the test images change only by your decision, as for release 0.13.0.
+2. Question: "Decision 2: the registry method asks for a history entry on every record change, while specification
+   section 3.4 lets phase P8 change only the field implementation, so 71 state changes carry no history entry. Which
+   rule applies?" Selected option: "Follow the method". The option stated: 71 history entries; method section 9 states
+   P1 to P8 are built; spec 3.4 allows both from version 16.
+3. Question: "Decision 3: D41 requires replacing the data plane key after a suspected disclosure, but the specification
+   states no procedure. Should version 16 state one?" Selected option: "Procedure in version 16". The option stated: set
+   the new key, restart the server (offers republished), check one partner read; the admin guide gains the steps.
+4. Question: "Decision 4: the annex check in checks.yml and section 15 runs with --require P3, while section 9.7 says the
+   last delivered phase and the annex files reach phase P5. Which phase should the check require?" Selected option:
+   "--require P5". The option stated: the check covers every annex file; all 29 are equal today, so it passes now.
+
 ## NOTICE
 
 This work is licensed under the [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode).
