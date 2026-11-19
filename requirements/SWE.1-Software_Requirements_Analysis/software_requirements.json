@@ -52,6 +52,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -181,6 +187,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -243,6 +255,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -313,6 +331,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -385,6 +409,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -454,6 +484,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -515,6 +551,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -578,6 +620,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -638,6 +686,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -704,6 +758,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -779,6 +839,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -847,6 +913,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -917,6 +989,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -995,6 +1073,12 @@
      "change": "statement reworded for the reference server (before: \"The battery passport dataset aggregation shall set the fields of a new dataset as the carry-over table states: the battery model of the original battery, the battery category recorded for the new use even when it differs, no batch, and a date of putting into service of its own on or after the date of the transition, leaving every field of the original dataset unchanged.\")",
      "reason": "rewording that removes a term of the battery passport application; Francesco, 2026-11-16: \"Approve, start stage 4\"",
      "approver": "Francesco"
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ],
    "sources": [
@@ -1065,6 +1149,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -1128,6 +1218,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -1182,6 +1278,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to partial (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -1420,6 +1522,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to partial (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -1542,6 +1650,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -1599,6 +1713,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -1653,6 +1773,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -1712,6 +1838,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -1768,6 +1900,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -1826,6 +1964,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -1878,6 +2022,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -1932,6 +2082,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to partial (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -2118,6 +2274,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -2178,6 +2340,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -2254,6 +2422,12 @@
      "change": "statement reworded for the reference server (before: \"When the recycling of a battery is recorded, the connector client shall make the end of that battery's passport known to the passport service provider in the form agreed with Francesco.\")",
      "reason": "rewording that removes a term of the battery passport application; Francesco, 2026-11-16: \"Approve, start stage 4\"",
      "approver": "Francesco"
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ],
    "sources": [
@@ -2404,6 +2578,12 @@
      "change": "statement reworded for the reference server (before: \"The background work shall send every outgoing notification (lifecycle, Digital Twin Event, Unique ID Push, certificate of analysis) exactly as the connector client built it, as a JSON document with HTTP POST and content type application/json, only through the connector client's data plane exchange with the receiver.\")",
      "reason": "Francesco, 2026-11-16: \"agreed\", on the recommendation to limit the requirement to the four lifecycle notifications",
      "approver": "Francesco"
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ],
    "sources": [
@@ -2480,6 +2660,12 @@
      "change": "statement reworded for the reference server (before: \"The background work shall send the notice of the end of a recycled battery's passport to the passport service provider within the time agreed with Francesco after the recycling is recorded.\")",
      "reason": "Francesco, 2026-11-16: \"for the reference implementation, send the notification with 5 seconds delay\"",
      "approver": "Francesco"
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ],
    "sources": [
@@ -2546,6 +2732,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to partial (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -2800,6 +2992,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -2859,6 +3057,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -2920,6 +3124,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -3051,6 +3261,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -3111,6 +3327,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -3170,6 +3392,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -4101,6 +4329,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to partial (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -4168,6 +4402,12 @@
      "change": "title and statement reworded for the reference server (before: {\"title\":\"Waste step records the current passport's producer, not the actor\",\"statement\":\"The terminal transition of the passport dataset lifecycle shall record as the responsible operator of a passport that reaches 'waste' and passes to its producer the manufacturer recorded on that passport row, without writing the acting company into the manufacturer of record.\"})",
      "reason": "Francesco, 2026-11-16: \"Approve all\", on the ten registry texts of the reference server specification",
      "approver": "Francesco"
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ],
    "sources": [
@@ -4243,6 +4483,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -4302,6 +4548,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -4363,6 +4615,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -4436,6 +4694,12 @@
      "change": "title shortened to the twelve words that the registry check allows (before: \"Direct re-use recorded as a change of purchaser, never as a lineage step\")",
      "reason": "the title that the owner approved on 2026-11-16 has thirteen words; the statement is unchanged; Francesco, 2026-11-16: \"ok, keep the shortened title\"",
      "approver": "Francesco"
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ],
    "sources": [
@@ -4504,6 +4768,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -4571,6 +4841,12 @@
      "change": "title and statement reworded for the reference server (before: {\"title\":\"Purchaser for point 4 access taken from the open ownership interval\",\"statement\":\"The access control shall take the purchaser of a battery for the point 4 access decisions from the open interval of the ownership timeline that the sale event of the ownership service of the reference server opens.\"})",
      "reason": "Francesco, 2026-11-16: \"Approve all\", on the ten registry texts of the reference server specification",
      "approver": "Francesco"
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ],
    "sources": [
@@ -4889,6 +5165,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -5072,6 +5354,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -5131,6 +5419,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -5199,6 +5493,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -5259,6 +5559,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -5379,6 +5685,12 @@
      "change": "title and statement reworded for the reference server (before: {\"title\":\"Previous holder's point 4 access ends with the closed ownership interval\",\"statement\":\"The access control shall deny the previous holder of a battery the point 4 information once the sale event of the ownership service of the reference server closes that holder's ownership interval.\"})",
      "reason": "Francesco, 2026-11-16: \"Approve all\", on the ten registry texts of the reference server specification",
      "approver": "Francesco"
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ],
    "sources": [
@@ -5441,6 +5753,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -5497,6 +5815,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -5552,6 +5876,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -5597,6 +5927,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -5647,6 +5983,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -5694,6 +6036,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -5738,6 +6086,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -5784,6 +6138,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -5828,6 +6188,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to partial (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -5876,6 +6242,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -5920,6 +6292,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -5969,6 +6347,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -6016,6 +6400,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -6065,6 +6455,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -6113,6 +6509,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -6158,6 +6560,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -6212,6 +6620,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ]
   },
@@ -6256,6 +6670,12 @@
      "date": "2026-11-16",
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
+     "approver": ""
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
     }
    ]
@@ -6310,6 +6730,12 @@
      "change": "title and statement reworded for the reference server (before: {\"title\":\"Database trigger refuses a change of a passport's manufacturer\",\"statement\":\"The relational database shall refuse, through a BEFORE UPDATE trigger on batteries, every UPDATE that changes manufacturer_id or the stored manufacturer identification of a passport row, for every role except the migrator role during a migration.\"})",
      "reason": "Francesco, 2026-11-16: \"Approve all\", on the ten registry texts of the reference server specification",
      "approver": "Francesco"
+    },
+    {
+     "date": "2026-11-19",
+     "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
+     "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
+     "approver": ""
     }
    ],
    "sources": [

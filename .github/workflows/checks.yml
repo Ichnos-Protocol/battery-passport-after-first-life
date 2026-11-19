@@ -61,9 +61,10 @@ jobs:
         run: node scripts/check-license-headers.mjs
       - name: Run the private reference check
         run: node scripts/check-private-references.mjs
-      # The argument names the last delivered phase.
+      # The argument names the last phase with an annex file, phase P5 (decision D96, The annex check
+      # requires phase P5).
       - name: Run the annex check
-        run: node scripts/check-annexes.mjs --require P3
+        run: node scripts/check-annexes.mjs --require P5
       - name: Run the specification check
         run: >-
           node scripts/spec-gate-check.mjs docs/architecture/implementation_plan.md

@@ -24,7 +24,7 @@ The table states what each folder holds on 2026-11-19.
 | `docs/proposal/` | The text of the proposal CX-0160-4 | Draft 0.8 of 2026-11-19 |
 | `docs/api/` | The OpenAPI specification `openAPI.yaml` of the lifecycle notification API (OpenAPI 3.1.0, four POST operations), the eight JSON schemas of `docs/api/schemas/`, and the generated JSON schema and the example payload of each proposed aspect model in `docs/api/aspects/` | Written in phases P1 and P2 of the implementation specification |
 | `docs/` | The methodology, the citation catalogue with 287 quotes, the list of the items that no standard covers, and the lessons from a first implementation | Written, listed in `docs/README.md` |
-| `docs/architecture/` | The implementation specification of the standalone reference server, `implementation_plan.md` | Version 15 of 2026-11-19; the owner approved version 7 on 2026-11-16, and versions 8 to 15 record the corrections, the differences and the owner's decisions that the execution of the phases found, each listed in the header of the specification; phases P1 (the contract) to P7 (the connector binding) are executed, and phase P8 writes the documentation, the remaining workflows and the registry states |
+| `docs/architecture/` | The implementation specification of the standalone reference server, `implementation_plan.md` | Version 16 of 2026-11-19; the owner approved version 7 on 2026-11-16, and versions 8 to 16 record the corrections, the differences and the owner's decisions that the execution of the phases found, each listed in the header of the specification; phases P1 (the contract) to P7 (the connector binding) are executed, and phase P8 writes the documentation, the remaining workflows and the registry states |
 | `docs/architecture/README.md`, `docs/admin/README.md`, `docs/adoption-view.md`, `docs/development-view.md`, `docs/operations-view.md` | The architecture documentation in the twelve arc42 sections, the administrator guide, and the adoption view, the development view and the operations view of a Tractus-X KIT | Written in phase P8 of the implementation specification |
 | `models/` | The three proposed aspect models BatteryPassportLifecycle, BatteryPassportSuccessors and BatteryPassportAccessMap (Semantic Aspect Meta Model, SAMM), each in version 1.0.0 with the status draft | Written in phase P2 of the implementation specification; each model passes the validation of the SAMM command line tool 2.11.1 |
 | `server/` | The reference server (Node.js 24, Express, PostgreSQL) | Written in phases P1 to P7: the composition root, the routes of the lifecycle notification API and of the operator endpoints, the services, the connector modules of Tractus-X EDC 0.13.0, the database access with the four migration files (18 tables, 12 row-level security policies) and 33 test files; `server/README.md` lists the folders |
@@ -46,7 +46,7 @@ node scripts/check-license-headers.mjs
 node scripts/check-sources.mjs
 node scripts/requirements-check.mjs
 node scripts/check-private-references.mjs
-node scripts/check-annexes.mjs --require P3
+node scripts/check-annexes.mjs --require P5
 ```
 
 The specification check needs Node.js only. Run the specification check at the repository root:

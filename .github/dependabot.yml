@@ -18,8 +18,9 @@
 # SPDX-License-Identifier: Apache-2.0
 ################################################################################
 
-# Weekly updates of the packages, of the actions of the workflows and of the container images
-# (TRG 8.05 of the Tractus-X Release Guidelines).
+# Weekly updates of the packages, of the actions of the workflows and of the container image of the server
+# (TRG 8.05 of the Tractus-X Release Guidelines). The test images of tck/docker-compose.yml change only by
+# the owner's decision (decision D93, No Dependabot entry for the test images).
 version: 2
 updates:
   - package-ecosystem: npm
@@ -36,9 +37,5 @@ updates:
       interval: weekly
   - package-ecosystem: docker
     directory: /server
-    schedule:
-      interval: weekly
-  - package-ecosystem: docker
-    directory: /tck
     schedule:
       interval: weekly

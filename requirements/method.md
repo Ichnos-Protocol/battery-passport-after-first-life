@@ -205,8 +205,12 @@ and the requirements that it verifies. The measures are inspections, analyses, d
 A review is a verification run. The run selects the measures for the commit under review, runs the measures on a clean
 copy, records each result with the commit, and summarises the results. A requirement that passed must not fail later.
 
-The reference server is not built yet. Each software requirement has the implementation state `missing`, and no
-measure has evidence.
+The reference server is built in the phases P1 to P8 of the implementation specification
+`docs/architecture/implementation_plan.md`. Phase P8 set the implementation state of the 71 software requirements that
+section 5.2 of the specification names: 65 software requirements have the state `implemented` and 6 software
+requirements have the state `partial`, and each change carries its history entry (decision D94, The registry method
+applies to the state changes). The other 31 software requirements have the state `missing` with the reason of the
+decision that defers them. No measure records evidence until a review run records its results.
 
 ## 10. Change, status and the owner's approval
 
