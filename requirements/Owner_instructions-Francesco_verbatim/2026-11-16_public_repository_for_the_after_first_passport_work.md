@@ -498,6 +498,24 @@ quoted as he answered them:
 4. Question: "Decision 4: in which format should the proposal be written?" Selected option: "Shared editable document".
    The option stated: comments in place; a second copy outside the repository.
 
+## The requirements appendix of the proposal (2026-12-01)
+
+Francesco's further order of 2026-12-01, quoted as he wrote it:
+
+> I forgot to mention, that in an appendix we should include the requirements derivation in the SPICE format, which we
+> already have. This will justify the complexity of the solution
+
+Francesco's choice on the question "The requirements appendix should justify the complexity of the solution. The
+registry holds about 500 records (65 stakeholder requirements, 80 system, 18 process, 102 software requirements, 178
+measures). Which form should the appendix take?", quoted as he selected it: "Derivation per exchange". The option
+stated: counts per level and source, then one table per data exchange with titles, short source quotes and decisions;
+about 15 pages; full registry linked.
+
+Francesco answered three earlier questions of 2026-12-01 (draft 0.9, a part 6 with the questions for the expert group,
+and the length of the main text) with the message above instead of a choice. The plan of 2026-12-01 took the
+recommended option of each, and Francesco approved that plan: draft 0.9 updates section 6.3 of CX-0160-4 with the
+reference implementation; a short part 6 lists the discussion points; the main text runs to about 10 to 12 pages.
+
 ## NOTICE
 
 This work is licensed under the [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode).
