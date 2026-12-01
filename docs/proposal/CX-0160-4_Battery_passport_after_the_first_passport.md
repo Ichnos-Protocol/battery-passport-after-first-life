@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | Status | Draft proposal for the Catena-X Digital Product Passport (DPP) Expert Group; not adopted, not normative |
-| Version | 0.8 (drafts 0.1 to 0.3 were revised after three independent reviews; draft 0.5 added the points for discussion of Annex D; draft 0.6 added the proposed access map model of section 3.4, the rules of section 2.2 items 8 to 12, the criterion CX-0160-4-CAC-016 and Annex B point 19, and changed Annex B point 11; draft 0.7 states that `AccessMapEntry.path` is a JSONPath query (RFC 9535) in section 3.4.2, adds RFC 9535 and the seven IDTA-02035 parts to the normative references of section 6.1, names the current draft in Annex A and names the four operations in decision D5 of Annex C; draft 0.8 adds the topic B.5 with Annex B point 20 on the descriptive error body across the connector, and names the current draft in Annex A) |
-| Date | 2026-11-19 |
+| Version | 0.9 (drafts 0.1 to 0.3 were revised after three independent reviews; draft 0.5 added the points for discussion of Annex D; draft 0.6 added the proposed access map model of section 3.4, the rules of section 2.2 items 8 to 12, the criterion CX-0160-4-CAC-016 and Annex B point 19, and changed Annex B point 11; draft 0.7 states that `AccessMapEntry.path` is a JSONPath query (RFC 9535) in section 3.4.2, adds RFC 9535 and the seven IDTA-02035 parts to the normative references of section 6.1, names the current draft in Annex A and names the four operations in decision D5 of Annex C; draft 0.8 adds the topic B.5 with Annex B point 20 on the descriptive error body across the connector, and names the current draft in Annex A; draft 0.9 names the reference implementation in section 6.3 and the current draft in Annex A) |
+| Date | 2026-12-01 |
 | Author | Francesco Maltoni, Ichnos Protocol, ordinary member of the Catena-X Association and member of the Catena-X Digital Product Passport Expert Group |
 | Document | proposed use case document CX-0160-4 of CX-0160 Battery Passport Data Management, beside CX-0160-1, CX-0160-2 (announced) and CX-0160-3, with one proposed change of the base document in its section 4.2 (section 4.2 of this document) |
 | Release | CX-Neptune; CX-0160 1.1.0 states that its version is not yet eligible for certification, and the criteria of Annex A apply once CX-0160 becomes eligible |
@@ -482,11 +482,11 @@ The processes repeat the obligations of sections 2 to 4 in their order of execut
 
 ### 6.3 REFERENCE IMPLEMENTATIONS
 
-A reference implementation is in preparation by the author.
+The public repository [battery-passport-after-first-life](https://github.com/Ichnos-Protocol/battery-passport-after-first-life) holds a reference implementation of CX-0160-4 under the Apache-2.0 licence: a reference server of the data provider, the second-life operator and the recycler, the three proposed models in SAMM, the OpenAPI specification of the lifecycle notification API, and a conformance test kit with one test file per criterion of Annex A. The conformance test kit runs every criterion against two bindings: three servers in one process, and three servers behind Tractus-X EDC 0.13.0 connectors with the Digital Twin Registry 0.13.0. On 2026-11-19 the conformance test kit passed 94 of 94 tests in each binding; the file `tck/README.md` of the repository, section "The fourth run of phase P7", records the run.
 
 ## Annex A: Conformity Assessment Criteria
 
-> General information: cxId CX-0160-4 (proposed); name Battery Passport after the First Passport; capability Battery Passport Data Management; version 0.8 (draft); release CX-Neptune.
+> General information: cxId CX-0160-4 (proposed); name Battery Passport after the First Passport; capability Battery Passport Data Management; version 0.9 (draft); release CX-Neptune.
 
 Every criterion has the assessment method Inspection unless the criterion names another, and is not automatable unless the criterion says so.
 
