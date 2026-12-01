@@ -220,7 +220,9 @@ decision that defers them. No measure records evidence until a review run record
   words state the approval. An empty `approver` means that the approval is open.
 - A decision of the owner is recorded in `SYS.1-Requirements_Elicitation/decisions.json` with the owner's words. Every
   requirement that the decision changes names the decision in `dependsOn` and in a history entry.
-- The last history entry of every carried record is the entry of the carry-over of 2026-11-16, with an empty approver.
+- Every carried record holds exactly one history entry of the carry-over of 2026-11-16, with an empty approver. The
+  history entries before the carry-over entry come from the private registry, and the history entries after the
+  carry-over entry were made in this repository (the owner's answer "Carry-over as the boundary" of 2026-11-27).
 - An identifier is never reused and never renumbered. The carried records keep the identifiers of the private registry.
 
 ## 11. Cybersecurity requirements

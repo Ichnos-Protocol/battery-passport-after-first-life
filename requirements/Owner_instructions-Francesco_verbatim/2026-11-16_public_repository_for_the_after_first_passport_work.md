@@ -437,6 +437,67 @@ selected option labels are quoted as he answered them:
    option: "Reword to first entry". The option stated: section 10 states that the first history entry of each carried
    record is the carry-over entry.
 
+## The Eco Pass KIT text and four answers (2026-11-27)
+
+Francesco's order of 2026-11-27, quoted as he wrote it:
+
+> to complete my proposal, I need to write the text for a Kit, as in the documentation: a business use case etc. look
+> into the matter and plan what to do about it
+
+Francesco chose one option for each of four questions of 2026-11-27. The questions and the selected option labels are
+quoted as he answered them:
+
+1. Question: "Decision 1: the proposal amends CX-0160, which the Eco Pass KIT documents. Which KIT should the
+   proposal's KIT text belong to?" Selected option: "Extend the Eco Pass KIT". The option stated: new sections in the
+   Eco Pass KIT for battery life after the first passport; one passport KIT; no new-KIT ticket.
+2. Question: "Decision 2: docs/adoption-view.md (phase P8, requirement PrR-CXD-023) already holds a vision, business
+   value and use cases for the reference server. How should the KIT text relate to it?" Selected option: "One KIT
+   folder replaces it". The option stated: kit/ in the upstream layout is the only adoption view; docs/adoption-view.md
+   deleted; PrR-CXD-023 reworded; dev and ops views stay and are linked.
+3. Question: "Decision 3: version 17 (the start of the server publishes every offer again) is written but untested and
+   uncommitted, because Docker was closed. What happens to it before the KIT work?" Selected option: "Park it as a
+   patch". The option stated: the KIT starts at once; version 17 waits and is reapplied later. Version 17 is parked on
+   2026-12-01 as the patch `v17-start-republication.patch` with the new file `startPublication.integration.test.mjs`,
+   both kept outside the tracked tree.
+4. Question: "Decision 4 (asked again, the earlier answer was interrupted): the carry-over entry of 2026-11-16 is the
+   first history entry of only 98 of 532 carried records. What should method section 10 say?" Selected option:
+   "Carry-over as the boundary". The option stated: one carry-over entry per record; entries before it from the private
+   registry, after it from this repository; true for all 532.
+
+## The proposal to the Digital Product Passport Expert Group and four answers (2026-12-01)
+
+Francesco's order, quoted as he wrote it in two messages:
+
+> so I need to make a proposal to the DPP expert committee about this:
+>
+> start with an abstract
+> describe the use cases, from the point of view of data transfer, not of batteries: the users are data consumer,
+> data producer, passport issuer etc.. that is the companies which transfer data.
+>
+> Then the necessary amendment to the standard CX-00160
+>
+> Then the description of the data model changes, their rationale
+> API: only the specific parts
+
+> then a description of the API: only the specific parts, not a generic Tractus x explanation
+
+Francesco chose one option for each of four questions of 2026-12-01. The questions and the selected option labels are
+quoted as he answered them:
+
+1. Question: "Decision 1: the expert group proposal and the Eco Pass KIT both need a business case and use cases. Which
+   one do we write now?" Selected option: "Proposal now, KIT later". The option stated: the KIT plan waits until the
+   expert group accepts, as your words of 2026-11-16 place the Tractus-X PR after the approval.
+2. Question: "Decision 2: draft 0.8 of CX-0160-4 holds the amendment in the layout of a Catena-X standard. How does the
+   new proposal in your five parts relate to it?" Selected option: "New proposal, 0.8 attached". The option stated: the
+   proposal explains and summarises in your five parts; part 3 points to draft 0.8 for the exact normative text; no
+   rule written twice.
+3. Question: "Decision 3: you named data consumer, data producer and passport issuer; Catena-X says data provider and
+   data consumer. Which participant names should the use cases use?" Selected option: "Catena-X roles". The option
+   stated: data provider, data consumer, passport issuer, notification sender, notification receiver, Business
+   Application Provider.
+4. Question: "Decision 4: in which format should the proposal be written?" Selected option: "Shared editable document".
+   The option stated: comments in place; a second copy outside the repository.
+
 ## NOTICE
 
 This work is licensed under the [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode).
