@@ -65,6 +65,12 @@ export async function hasAccessMapVersion(client, modelId) {
   return (await client.query("SELECT 1 FROM access_map_versions WHERE battery_model_id = $1 LIMIT 1", [modelId])).rowCount > 0;
 }
 
+// Every battery model that holds an access map version, in the order of the model id: the access map
+// offers of the start publication of decision D95 (The replacement of the data plane key).
+export async function listModelIdsWithAccessMap(client) {
+  return (await client.query("SELECT DISTINCT battery_model_id FROM access_map_versions ORDER BY battery_model_id")).rows.map((row) => row.battery_model_id);
+}
+
 // The entries of one version, in the order of their primary key.
 export async function listAccessMapEntries(client, mapId) {
   return (await client.query("SELECT * FROM access_map_entries WHERE map_id = $1 ORDER BY aspect, twin_level, path", [mapId])).rows;

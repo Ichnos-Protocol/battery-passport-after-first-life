@@ -49,6 +49,11 @@ export async function findBatteryModelByPartId(client, manufacturerPartId) {
 export async function listPassportIdsOfModel(client, modelId) {
   return (await client.query("SELECT id FROM passports WHERE battery_model_id = $1 ORDER BY id", [modelId])).rows.map((row) => row.id);
 }
+// Every passport that the policy shows the acting company, in the order of id: the passports of the
+// start publication of decision D95 (The replacement of the data plane key).
+export async function listPassportIds(client) {
+  return (await client.query("SELECT id FROM passports ORDER BY id")).rows.map((row) => row.id);
+}
 
 // Passports.
 export async function insertPassport(client, passport) {

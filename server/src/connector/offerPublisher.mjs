@@ -23,7 +23,7 @@
 // record offer restricted to purchaser, operators and authorities), with decision D3 (The access map and
 // the whole aspect) [waits for the owner], decision D4 (One offer per lifecycle model), decision D33 (The
 // offers of an ended passport) [waits for the owner] and decision D47 (The access to the notification
-// asset) [waits for the owner]. System requirements SyR-PASS-236 (Lifecycle record offered only to
+// asset) [waits for the owner], and decision D95 (The replacement of the data plane key). System requirements SyR-PASS-236 (Lifecycle record offered only to
 // purchaser, operators and authorities) and SyR-LIFE-011 (Recycling ends the battery's passport
 // dataset). Sections 9.2.5 and 10.5 of docs/architecture/implementation_plan.md.
 // The one caller of the offer store (EL-CXCLIENT, the connector client). The publisher builds each
@@ -39,7 +39,7 @@ import {
 } from "./policyBuilder.mjs";
 
 // Returns the offer publisher of a deployment.
-export function createOfferPublisher({ offerStore, config, clock, passportRepository, accessRecordRepository, accessMaps }) {
+export function createOfferPublisher({ offerStore, config, clock, passportRepository, accessRecordRepository, accessMaps, accessMapRepository, issuerContractRepository }) {
   async function publishNotificationAsset() {
     const offer = buildNotificationAssetOffer({ allowedBpnls: config.notificationAllowedBpnls });
     await offerStore.publish(offer);
@@ -97,7 +97,26 @@ export function createOfferPublisher({ offerStore, config, clock, passportReposi
     await offerStore.withdraw(`battery-information-${contractId}`);
   }
 
+  // The start publication of decision D95 (The replacement of the data plane key): every offer of the
+  // deployment again, with the data address of the current configuration, through the four functions
+  // above. The order is the notification asset, the access map offers by model id, the offers of each
+  // passport by passport id, and the offer of each provider contract without an end. The first failure
+  // rejects the call, and no later offer is published, so that the start stops (fail fast).
+  async function publishAllOffers({ client }) {
+    await publishNotificationAsset();
+    const modelIds = await accessMapRepository.listModelIdsWithAccessMap(client);
+    for (const modelId of modelIds) await publishAccessMapOffer({ modelId });
+    const passportIds = await passportRepository.listPassportIds(client);
+    for (const passportId of passportIds) await publishPassportOffers({ client, passportId });
+    const contracts = await issuerContractRepository.listUnendedProviderContracts(client);
+    for (const contract of contracts) {
+      await publishBatteryInformationOffer({ contractId: contract.id, issuerBpnl: contract.issuer_bpnl, passportIdentifier: contract.passport_identifier });
+    }
+    return { notificationAssets: 1, accessMaps: modelIds.length, passports: passportIds.length, providerContracts: contracts.length };
+  }
+
   return Object.freeze({
+    publishAllOffers,
     publishNotificationAsset,
     publishPassportOffers,
     publishAccessMapOffer,

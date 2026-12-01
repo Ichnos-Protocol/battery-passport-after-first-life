@@ -21,7 +21,7 @@ The table states what the folder holds after phases P1 (the contract) to P7 (the
 | `src/validation/` | The validator of the request bodies and of the notification messages, and the one compiler of the aspect schemas in the draft-04 dialect of JSON Schema |
 | `src/db/` | The migration runner with the command `npm run migrate`, the role creation with the command `npm run create-role`, the pool, the transaction helper, the health check and the four migration files of `src/db/migrations/` (18 tables and 12 row-level security policies) |
 | `schemas/` | The eleven schema files of the request bodies of the operator endpoints |
-| `test/` | The 33 test files of section 14.2 of the implementation specification, the test database module `test/support/database.mjs` and the fixtures of `test/fixtures/` |
+| `test/` | The 34 test files of section 14.2 of the implementation specification, the test database module `test/support/database.mjs` and the fixtures of `test/fixtures/` |
 
 The database tests need a PostgreSQL 17 database and the two variables `TEST_DATABASE_URL` and `TEST_APP_ROLE_PASSWORD`, which `INSTALL.md` describes. Run every test in this folder:
 

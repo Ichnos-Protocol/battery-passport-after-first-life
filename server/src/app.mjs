@@ -94,7 +94,7 @@ export function createApp({ config, pool, clock, transport, offerStore, twinRegi
   });
   const submodels = createSubmodelService({ passportRepository, companyRepository, recordReader, accessRecords });
   const issuerContracts = createIssuerContractService({ repository: issuerContractRepository, passportRepository, validator, clock, ownBpnl: config.ownBpnl });
-  const offerPublisher = createOfferPublisher({ offerStore, config, clock, passportRepository, accessRecordRepository, accessMaps });
+  const offerPublisher = createOfferPublisher({ offerStore, config, clock, passportRepository, accessRecordRepository, accessMaps, accessMapRepository, issuerContractRepository });
   const exposure = createExposure({ config, clock, twinRegistry, offerPublisher, passportRepository, accessMapRepository, logger });
   const audit = createAuditLog({ pool, repository: auditRepository, clock, logger, ownBpnl: config.ownBpnl, retrySeconds: config.notificationRetrySeconds });
   const sender = createNotificationSender({

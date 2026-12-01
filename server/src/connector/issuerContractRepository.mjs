@@ -68,6 +68,12 @@ export async function endIssuerContract(client, contractId, validTo) {
   return one(await client.query("UPDATE issuer_contracts SET valid_to = $2 WHERE id = $1 RETURNING *", [contractId, validTo]));
 }
 
+// Every provider contract without an end, in the order of valid_from and id: the battery information
+// offers of the start publication of decision D95 (The replacement of the data plane key).
+export async function listUnendedProviderContracts(client) {
+  return (await client.query("SELECT * FROM issuer_contracts WHERE side = 'provider' AND valid_to IS NULL ORDER BY valid_from, id")).rows;
+}
+
 export async function setPullState(client, contractId, { pullState, pullCause }) {
   return one(await client.query("UPDATE issuer_contracts SET pull_state = $2, pull_cause = $3 WHERE id = $1 RETURNING *", [contractId, pullState, pullCause]));
 }

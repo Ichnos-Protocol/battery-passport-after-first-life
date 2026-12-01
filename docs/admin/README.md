@@ -121,11 +121,21 @@ Every caller that reaches the port of the server and holds the data plane key ca
 4. The server compares the digests of the two keys in constant time, and the administrator needs no action for this part.
 5. A holder of `OPERATOR_TOKEN_SECRET` can sign an operator token, so the secret stays with the administrator of the deployment.
 
-### 8.2 The access to the notification asset (D47) [waits for the owner]
+### 8.2 The replacement of the data plane key (D95)
+
+The data address of every offer holds the data plane key as the static header `header:<DATA_PLANE_KEY_HEADER>`, and the server accepts only the key of its configuration. The administrator replaces the key after a suspected disclosure in three steps (decision D95, The replacement of the data plane key):
+
+1. The administrator sets the new value of `DATA_PLANE_KEY`, 32 characters or more, in the configuration of the server, from the secret store of the deployment.
+2. The administrator restarts the server. The start runs `publishAllOffers` of `server/src/connector/offerPublisher.mjs`, which publishes every offer of section 5 again with the new key: the notification asset, the access map offer of every battery model with an access map, the offers of every passport, and the offer of every provider contract without an end. A failed publication stops the start before the port opens, and the administrator removes the cause and starts the server again.
+3. The administrator checks one partner read through the connector, for example a read of the access map of a battery model, which answers 200.
+
+The start registers no twin again, because a submodel descriptor holds the address of the own data plane and no key.
+
+### 8.3 The access to the notification asset (D47) [waits for the owner]
 
 A participant that knows a passport identifier can report the waste status of the passport, which no later step reverts, and can then report its end. The bound has three parts. The administrator of a data provider can limit the notification asset to its business partners with `NOTIFICATION_ALLOWED_BPNLS`. Every applied notification is stored with its sender, its content and its time and is never changed. The receiver guard of decision D7 (The receiver guard) ties the sender of the header to the participant that negotiated the contract. The open default and the absence of a step that reverts a waste status are chosen by the specification, and the owner has not decided [waits for the owner].
 
-### 8.3 The database role (D24)
+### 8.4 The database role (D24)
 
 A defect of the server, or an injected statement, acts with the privileges of the role `refserver_app`. The role cannot disable a trigger, change a policy, delete a record or replace a table inside a trigger function. The role sets the two transaction settings `app.acting_bpnl` and `app.today` itself, so the policies protect against a defect of the server code and do not protect against a party that holds the password of the role. The administrator therefore keeps the password of `refserver_app` only in the secret store of the deployment and in the variable `DATABASE_URL` of the server process. The logger writes no connection string, the server offers no endpoint that takes SQL text, and every statement of the server passes its values as parameters.
 

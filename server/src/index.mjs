@@ -22,7 +22,7 @@
 // and SwR-DATASET-200 (Passport rows written only in the data provider's deployment), with decision D6
 // (One deployment, one company, one writer), decision D24 (Two database roles and row-level security)
 // and decision D60 (A fixed search path for every function, no temporary table for the application
-// role, and a database of its own). Section 9.2.1 of docs/architecture/implementation_plan.md.
+// role, and a database of its own), and decision D95 (The replacement of the data plane key). Section 9.2.1 of docs/architecture/implementation_plan.md.
 // The one composition root of the reference server (EL-BACKEND, the HTTP API) and the command
 // "npm start": the only module of the server that reads process.env. The two statements of the start
 // checks are read statements of the catalogue that section 9.2.1 assigns to this module.
@@ -35,6 +35,7 @@ import { createMemoryReceiverResolver } from "./connector/memoryReceiverResolver
 import { createMemoryTransport } from "./connector/memoryTransport.mjs";
 import { upsertOwnCompany } from "./dataset/companyRepository.mjs";
 import { createPool } from "./db/pool.mjs";
+import { withTransaction } from "./db/transaction.mjs";
 import { createLogger } from "./logger.mjs";
 import { createMemoryTwinRegistry } from "./twins/memoryTwinRegistry.mjs";
 
@@ -114,7 +115,13 @@ async function main() {
     const ports = await bindingOf(config, holder, logger);
     const { app, worker } = createApp({ config, pool, clock, ...ports, logger });
     holder.register(app);
-    await app.locals.context.offerPublisher.publishNotificationAsset();
+    // Decision D95 (The replacement of the data plane key): the start publishes every offer of the
+    // deployment again with the data address of this configuration, and a failed publication stops the
+    // start through the catch block below.
+    const published = await withTransaction(pool, { actingBpnl: config.ownBpnl, today: clock.now().toISOString().slice(0, 10) }, (client) =>
+      app.locals.context.offerPublisher.publishAllOffers({ client }),
+    );
+    logger.info("The offers of the deployment were published.", published);
     worker.start();
     // Express 5 calls the callback of listen also with an error, so the start is logged on the event
     // listening only.
