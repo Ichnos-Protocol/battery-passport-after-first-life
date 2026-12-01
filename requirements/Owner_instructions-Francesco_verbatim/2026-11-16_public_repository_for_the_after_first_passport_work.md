@@ -542,6 +542,16 @@ Passport Expert Group and of its Appendix A. The questions and his answers are q
    'CX-0160 1.1.0 today' and 'Proposed'; a new model or message shows its properties (name, type, meaning), an
    unchanged item is not listed.
 
+## Dependabot pull requests (2026-12-01)
+
+Francesco asked on 2026-12-01 what Dependabot is and why Dependabot had opened four pull requests. The recommendation
+put to him was: merge pull requests #4 and #5 (the CodeQL actions analyze and init from 4.39.3 to 4.39.5) together,
+merge pull request #3 (TruffleHog from 3.99.9 to 3.100.1), close pull request #2 (the image node from 24 to 26 in
+/server), and add a rule to `.github/dependabot.yml` that keeps the image node at version 24. His answer, quoted as he
+wrote it:
+
+> ok, do as you recommend
+
 ## NOTICE
 
 This work is licensed under the [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode).

@@ -35,7 +35,12 @@ updates:
     directory: /
     schedule:
       interval: weekly
+  # The reference server runs on Node.js 24, so the image node takes no major update (the owner's
+  # answer of 2026-12-01, section "Dependabot pull requests (2026-12-01)" of the owner's file).
   - package-ecosystem: docker
     directory: /server
     schedule:
       interval: weekly
+    ignore:
+      - dependency-name: node
+        update-types: ["version-update:semver-major"]
