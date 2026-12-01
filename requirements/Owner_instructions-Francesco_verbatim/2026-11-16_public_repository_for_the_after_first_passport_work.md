@@ -516,6 +516,32 @@ and the length of the main text) with the message above instead of a choice. The
 recommended option of each, and Francesco approved that plan: draft 0.9 updates section 6.3 of CX-0160-4 with the
 reference implementation; a short part 6 lists the discussion points; the main text runs to about 10 to 12 pages.
 
+## Five answers after the review of the proposal (2026-12-01)
+
+Francesco answered five questions of 2026-12-01, after an independent review of the proposal to the Digital Product
+Passport Expert Group and of its Appendix A. The questions and his answers are quoted as he gave them:
+
+1. Question: "Decision 1: your answer to Q-1006 (recycling result to the producers) uses the central discovery and
+   notifies every predecessor operator; draft decisions D13 and D16 later set DID discovery and three mandatory
+   receivers. How should the registry reconcile them?" Selected option: "D13 and D16 refine it". The option stated:
+   your direct notice by the recycler stays; a history entry names D13 for the discovery and D16 for the receivers.
+2. Question: "Decision 2: your answer to Q-1009 says a new passport is a new EU registry registration, while draft 0.9
+   lists the registration as open point 6 because no stored text states it. Which way?" Selected option: "Q-1009 as
+   your reading". The option stated: Annex B point 6 of the next draft cites Q-1009 as the author's reading; the
+   question stays open for the expert group.
+3. Question: "Decision 3: three source corrections: replace the garbled quote of StR-CXD-095 with the record's clean
+   quote; link Q-1012 (battery identifier kept or renewed) to SyR-LIFE-026 and SwR-TWINS-154; draft 0.10 names shared
+   uuid 2.1.0 as the model files import. Approve?" Selected option: "Approve all three". The option stated: one registry
+   commit, one draft 0.10 commit, then the appendix is regenerated.
+4. Question: "Decision 4: the proposal copies the model property tables, two payloads and draft Tables 4.3 and 4.4
+   (7,600 words, 63 % of the draft). How should the proposal show the model and API details?" Francesco's answer, in
+   his own words: "put in the table only the difference from today's version of CX-00160".
+5. Question: "Your answer 4: the tables show only the difference from CX-0160 1.1.0. The three models and the four
+   notifications do not exist in CX-0160 1.1.0, so each property of them is new. Which table form do you mean?"
+   Selected option: "Today vs proposed, with new props". The option stated: one table per area with the columns
+   'CX-0160 1.1.0 today' and 'Proposed'; a new model or message shows its properties (name, type, meaning), an
+   unchanged item is not listed.
+
 ## NOTICE
 
 This work is licensed under the [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode).
