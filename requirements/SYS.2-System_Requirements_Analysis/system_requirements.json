@@ -1301,13 +1301,14 @@
     "IF-TWINS-DTR",
     "IF-DPPSP-CONNECTOR"
    ],
-   "rationale": "SyR-LIFE-026 refines StR-LIFE-027 (Art. 77(3)): the operator attributes the identifier, and two passports never answer to one identifier. Q-969 (persistent battery identifier of DIN 6.1.2.2 a)) may change this requirement.",
+   "rationale": "SyR-LIFE-026 refines StR-LIFE-027 (Art. 77(3)): the operator attributes the identifier, and two passports never answer to one identifier. Decision Q-969 (whether a new passport keeps the battery's unique identifier) is decided: every new passport receives a new unique identifier. Decision Q-1012 (whether the battery identifier changes when a new passport is issued) is decided: the battery identifier of DIN DKE SPEC 99100 6.1.2.2 a) persists where one physical battery keeps its identity, and a battery remanufactured or assembled from several batteries gets a new battery identifier.",
    "priority": "must",
    "releasePlan": "this-release",
    "appliesFrom": "18 February 2027 (Art. 77(1)), for each LMT battery, each industrial battery with a capacity greater than 2 kWh and each electric vehicle battery placed on the market or put into service",
    "dependsOn": [
     "Q-034",
-    "Q-969"
+    "Q-969",
+    "Q-1012"
    ],
    "verification": [
     "VM-SYS-LIFE-012"
@@ -1360,6 +1361,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-12-01",
+     "change": "dependsOn: Q-1012 (whether the battery identifier changes when a new passport is issued) added; rationale: the sentence that said Q-969 \"may change this requirement\" replaced by the decided answers of Q-969 and Q-1012 (before: \"SyR-LIFE-026 refines StR-LIFE-027 (Art. 77(3)): the operator attributes the identifier, and two passports never answer to one identifier. Q-969 (persistent battery identifier of DIN 6.1.2.2 a)) may change this requirement.\")",
+     "reason": "Francesco, 2026-12-01, answer 3 (\"Approve all three\"), requirements/Owner_instructions-Francesco_verbatim/2026-11-16_public_repository_for_the_after_first_passport_work.md, section \"Five answers after the review of the proposal (2026-12-01)\"",
+     "approver": "Francesco"
     }
    ]
   },

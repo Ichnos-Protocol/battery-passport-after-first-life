@@ -2221,8 +2221,15 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-12-01",
+     "change": "note added: draft decision D13 (the connector found through CX-0167 and the DID discovery of CX-0018 section 2.6) refines the discovery of the answer, and draft decision D16 (the three mandatory receivers of the PassportEnded notification, with the data providers of the predecessor passports as MAY) refines the receivers; the answer, a direct notice from the recycler, stays",
+     "reason": "Francesco, 2026-12-01, answer 1 (\"D13 and D16 refine it\"), requirements/Owner_instructions-Francesco_verbatim/2026-11-16_public_repository_for_the_after_first_passport_work.md, section \"Five answers after the review of the proposal (2026-12-01)\"",
+     "approver": "Francesco"
     }
-   ]
+   ],
+   "note": "The answer of 2026-11-09 stays: the recycler notifies directly. Draft decision D13 of CX-0160-4 (Annex C of the draft) refines the discovery: the recycler finds the receiver's connector through CX-0167 and the DID discovery of CX-0018 section 2.6. Draft decision D16 refines the receivers: the data provider of the ended passport, the manufacturer that the public nameplate names and the successor from whom the recycler received the battery MUST receive the PassportEnded notification, and the data providers of the predecessor passports MAY receive the notification."
   },
   {
    "id": "Q-1007",
@@ -2328,8 +2335,15 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-12-01",
+     "change": "note added: the answer is the author's reading, Annex B point 6 of draft 0.10 of CX-0160-4 cites it, and the question stays open for the Catena-X Digital Product Passport Expert Group",
+     "reason": "Francesco, 2026-12-01, answer 2 (\"Q-1009 as your reading\"), requirements/Owner_instructions-Francesco_verbatim/2026-11-16_public_repository_for_the_after_first_passport_work.md, section \"Five answers after the review of the proposal (2026-12-01)\"",
+     "approver": "Francesco"
     }
-   ]
+   ],
+   "note": "The answer of 2026-11-05 is the author's reading: no stored text states whether the new passport of a battery placed on the market again is a new registration in the registry of digital product passports. Annex B point 6 of draft 0.10 of CX-0160-4 cites decision Q-1009 as the author's reading, and the question stays open for the Catena-X Digital Product Passport Expert Group."
   },
   {
    "id": "Q-1010",
@@ -2413,7 +2427,8 @@
    "recommendation": "Option A: the passport identifier follows Art. 77(3) and decision Q-969, and the battery identifier follows DIN DKE SPEC 99100 §6.1.2.2 a) wherever one physical battery keeps its identity.",
    "blocks": [],
    "relatedRequirements": [
-    "SyR-LIFE-026"
+    "SyR-LIFE-026",
+    "SwR-TWINS-154"
    ],
    "askedBy": [
     "after-first-passport-2026-11-09"
@@ -2430,6 +2445,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-12-01",
+     "change": "relatedRequirements: SwR-TWINS-154 (New PartInstance twin registered for a new passport, originals untouched) added (before: [\"SyR-LIFE-026\"])",
+     "reason": "Francesco, 2026-12-01, answer 3 (\"Approve all three\"), requirements/Owner_instructions-Francesco_verbatim/2026-11-16_public_repository_for_the_after_first_passport_work.md, section \"Five answers after the review of the proposal (2026-12-01)\"",
+     "approver": "Francesco"
     }
    ]
   },

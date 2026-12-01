@@ -5125,7 +5125,8 @@
    "releasePlan": "this-release",
    "dependsOn": [
     "Q-969",
-    "Q-1008"
+    "Q-1008",
+    "Q-1012"
    ],
    "implementation": {
     "state": "implemented",
@@ -5171,6 +5172,12 @@
      "change": "implementation state set to implemented (state before: missing; note before: \"The reference server of this repository is not built yet.\")",
      "reason": "state set by phase P8, specification version 16 (decision D94, The registry method applies to the state changes; docs/architecture/implementation_plan.md)",
      "approver": ""
+    },
+    {
+     "date": "2026-12-01",
+     "change": "dependsOn: Q-1012 (whether the battery identifier changes when a new passport is issued) added",
+     "reason": "Francesco, 2026-12-01, answer 3 (\"Approve all three\"), requirements/Owner_instructions-Francesco_verbatim/2026-11-16_public_repository_for_the_after_first_passport_work.md, section \"Five answers after the review of the proposal (2026-12-01)\"",
+     "approver": "Francesco"
     }
    ]
   },

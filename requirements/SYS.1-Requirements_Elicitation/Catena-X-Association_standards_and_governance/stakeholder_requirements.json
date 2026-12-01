@@ -167,12 +167,7 @@
     {
      "source": "SRC-CX-0151-TITAN",
      "locator": "4.1.1",
-     "quote": "For a notification API API An API is a way for two or more computer programs to communicate with each other. , only the HTTP"
-    },
-    {
-     "source": "SRC-CX-0151-TITAN",
-     "locator": "4.1.1",
-     "quote": "method POST is allowed."
+     "quote": "For a notification API, only the HTTP method POST is allowed."
     }
    ],
    "rationale": "Every notification is a request body posted to one endpoint per operation.",
@@ -218,6 +213,12 @@
      "change": "carried over from the private registry of the battery passport application",
      "reason": "decision Q-1014 (where the reference implementation of the after-first-passport work is built)",
      "approver": ""
+    },
+    {
+     "date": "2026-12-01",
+     "change": "sources: the two split quotes of SRC-CX-0151-TITAN section 4.1.1, which held the glossary tooltip text of the web page, replaced by the one clean sentence \"For a notification API, only the HTTP method POST is allowed.\", verified against the stored CX-0151 1.1.0 page text with the tooltips removed and equal to the record's CX-Neptune quote (before: [{\"source\":\"SRC-CX-0151-TITAN\",\"locator\":\"4.1.1\",\"quote\":\"For a notification API API An API is a way for two or more computer programs to communicate with each other. , only the HTTP\"},{\"source\":\"SRC-CX-0151-TITAN\",\"locator\":\"4.1.1\",\"quote\":\"method POST is allowed.\"}])",
+     "reason": "Francesco, 2026-12-01, answer 3 (\"Approve all three\"), requirements/Owner_instructions-Francesco_verbatim/2026-11-16_public_repository_for_the_after_first_passport_work.md, section \"Five answers after the review of the proposal (2026-12-01)\"",
+     "approver": "Francesco"
     }
    ]
   },
