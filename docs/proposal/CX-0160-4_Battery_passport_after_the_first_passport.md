@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Status | Draft proposal for the Catena-X Digital Product Passport (DPP) Expert Group; not adopted, not normative |
-| Version | 0.9 (drafts 0.1 to 0.3 were revised after three independent reviews; draft 0.5 added the points for discussion of Annex D; draft 0.6 added the proposed access map model of section 3.4, the rules of section 2.2 items 8 to 12, the criterion CX-0160-4-CAC-016 and Annex B point 19, and changed Annex B point 11; draft 0.7 states that `AccessMapEntry.path` is a JSONPath query (RFC 9535) in section 3.4.2, adds RFC 9535 and the seven IDTA-02035 parts to the normative references of section 6.1, names the current draft in Annex A and names the four operations in decision D5 of Annex C; draft 0.8 adds the topic B.5 with Annex B point 20 on the descriptive error body across the connector, and names the current draft in Annex A; draft 0.9 names the reference implementation in section 6.3 and the current draft in Annex A) |
+| Version | 0.10 (drafts 0.1 to 0.3 were revised after three independent reviews; draft 0.5 added the points for discussion of Annex D; draft 0.6 added the proposed access map model of section 3.4, the rules of section 2.2 items 8 to 12, the criterion CX-0160-4-CAC-016 and Annex B point 19, and changed Annex B point 11; draft 0.7 states that `AccessMapEntry.path` is a JSONPath query (RFC 9535) in section 3.4.2, adds RFC 9535 and the seven IDTA-02035 parts to the normative references of section 6.1, names the current draft in Annex A and names the four operations in decision D5 of Annex C; draft 0.8 adds the topic B.5 with Annex B point 20 on the descriptive error body across the connector, and names the current draft in Annex A; draft 0.9 names the reference implementation in section 6.3 and the current draft in Annex A; draft 0.10 names version 2.1.0 of the shared model `io.catenax.shared.uuid` in sections 3.2.2 and 3.3, as both model files import, adds to Annex B point 6 the author's reading of the registration of a new passport, and names the current draft in Annex A) |
 | Date | 2026-12-01 |
 | Author | Francesco Maltoni, Ichnos Protocol, ordinary member of the Catena-X Association and member of the Catena-X Digital Product Passport Expert Group |
 | Document | proposed use case document CX-0160-4 of CX-0160 Battery Passport Data Management, beside CX-0160-1, CX-0160-2 (announced) and CX-0160-3, with one proposed change of the base document in its section 4.2 (section 4.2 of this document) |
@@ -283,7 +283,7 @@ A first passport that never reaches the waste status carries neither the lifecyc
 | `wasteResponsibility` | entity `WasteResponsibility` | no | present once the battery is waste (section 2.1.5) |
 | `endOfPassport` | entity `EndOfPassport` | no | present once the battery is recycled (section 2.1.7) |
 | `PassportLink.passportIdentifier` | `samm-c:Text` | yes | the `digitalProductPassportId` of the original passport |
-| `PassportLink.catenaXId` | `urn:samm:io.catenax.shared.uuid:2.0.0#UuidV4Trait` | yes | the `catenaXId` of the original twin |
+| `PassportLink.catenaXId` | `urn:samm:io.catenax.shared.uuid:2.1.0#UuidV4Trait` | yes | the `catenaXId` of the original twin |
 | `PassportLink.dataProviderBpnl` | `urn:samm:io.catenax.shared.business_partner_number:2.0.0#BpnlTrait` | yes | the BPNL of the data provider of the original passport (the `manufacturerId` of the original twin) |
 | `PassportLink.operation` | `samm-c:Enumeration`: `preparationForReUse`, `preparationForRepurposing`, `repurposing`, `remanufacturing` | yes | the operation that issued the new passport |
 | `PassportLink.operationDate` | `samm-c:Timestamp` | yes | the date the new passport was issued |
@@ -321,7 +321,7 @@ The successors model carries a `samm-c:List` `successors` of the entity `Success
 | Property | SAMM characteristic | Mandatory | Meaning |
 |---|---|---|---|
 | `SuccessorLink.passportIdentifier` | `samm-c:Text` | yes | the `digitalProductPassportId` of the new passport |
-| `SuccessorLink.catenaXId` | `urn:samm:io.catenax.shared.uuid:2.0.0#UuidV4Trait` | yes | the `catenaXId` of the new twin |
+| `SuccessorLink.catenaXId` | `urn:samm:io.catenax.shared.uuid:2.1.0#UuidV4Trait` | yes | the `catenaXId` of the new twin |
 | `SuccessorLink.secondLifeOperatorBpnl` | `urn:samm:io.catenax.shared.business_partner_number:2.0.0#BpnlTrait` | yes | the BPNL of the second-life operator |
 | `SuccessorLink.operation` | `samm-c:Enumeration`, the four values of `PassportLink.operation` | yes | the operation that issued the new passport |
 | `SuccessorLink.operationDate` | `samm-c:Timestamp` | yes | the date the new passport was issued |
@@ -486,7 +486,7 @@ The public repository [battery-passport-after-first-life](https://github.com/Ich
 
 ## Annex A: Conformity Assessment Criteria
 
-> General information: cxId CX-0160-4 (proposed); name Battery Passport after the First Passport; capability Battery Passport Data Management; version 0.9 (draft); release CX-Neptune.
+> General information: cxId CX-0160-4 (proposed); name Battery Passport after the First Passport; capability Battery Passport Data Management; version 0.10 (draft); release CX-Neptune.
 
 Every criterion has the assessment method Inspection unless the criterion names another, and is not automatable unless the criterion says so.
 
@@ -531,7 +531,7 @@ Annex XIII point 4 of Regulation (EU) 2023/1542 makes the information of an indi
 
 Art. 77(7) gives a battery placed on the market again after preparation for re-use, preparation for repurposing, repurposing or remanufacturing a new passport, and Art. 77(3) links the QR code to one unique identifier. DIN DKE SPEC 99100 separates the battery identifier (§6.1.2.2) from the passport identifier (§6.1.2.1). CX-0160-4 gives every new passport a new passport identifier, keeps the battery identifier for one battery, and keeps the battery model of the original battery as the reference of the design. The points below name the readings that no stored text states.
 
-- **Point 6: The registration of a new passport is open.** Art. 77(10) requires the economic operator placing the battery on the market to upload the unique identifier in the registry; Implementing Regulation (EU) 2026/1778 links new versions of one passport to the original registration identifier and leaves the actions of remanufacturers to other Union law.
+- **Point 6: The registration of a new passport is open.** Art. 77(10) requires the economic operator placing the battery on the market to upload the unique identifier in the registry; Implementing Regulation (EU) 2026/1778 links new versions of one passport to the original registration identifier and leaves the actions of remanufacturers to other Union law. The author reads a new passport as a new registration with the new unique identifier (decision Q-1009 of the [requirements registry](../../requirements/SYS.1-Requirements_Elicitation/decisions.json) of this repository), and no stored text states the rule.
 - **Point 7: The battery identifier follows DIN DKE SPEC 99100.** Art. 77(3) names one unique identifier to which the QR code links; DIN DKE SPEC 99100 §6.1.2.2 a) reads it as a persistent battery identifier and §6.1.2.1 a) expects several passports for one physical battery. CX-0160-4 keeps the battery identifier for one battery and renews it for a battery made from several batteries; no stored text states the renewal.
 - **Point 12: The battery model of a battery made from batteries of different models is open.** Decision D7 keeps the battery model of the original battery; for a battery remanufactured from batteries of different models, the second-life operator chooses one of the original models, which no stored text states.
 - **Point 15: No status value marks a superseded original passport.** Annex XIII point 4(c) offers five values, and Art. 77(4) requires the passport to be up to date; CX-0160-4 keeps the last value of the original passport and shows the supersession through the predecessor link and the optional forward link.

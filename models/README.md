@@ -14,7 +14,7 @@ Each namespace folder holds the file `RELEASE_NOTES.md` and the version folder `
 
 ## The imported shared models
 
-The lifecycle model and the successors model import the two shared models `urn:samm:io.catenax.shared.uuid:2.1.0#` and `urn:samm:io.catenax.shared.business_partner_number:2.0.0#`. The folder `sources/Tractus-X/semantic-models/` stores both shared models in these versions. Sections 3.2.2 and 3.3 of draft 0.7 of the proposal name version 2.0.0 of the shared model `io.catenax.shared.uuid`, and the next draft of the proposal names version 2.1.0.
+The lifecycle model and the successors model import the two shared models `urn:samm:io.catenax.shared.uuid:2.1.0#` and `urn:samm:io.catenax.shared.business_partner_number:2.0.0#`. The folder `sources/Tractus-X/semantic-models/` stores both shared models in these versions. Sections 3.2.2 and 3.3 of draft 0.10 of the proposal name version 2.1.0 of the shared model `io.catenax.shared.uuid`, as both model files import.
 
 ## The validation command
 
